@@ -1,0 +1,13 @@
+# Audio files
+*.wav
+*.mp3
+*.flac
+
+# Datasets
+data/
+datasets/
+
+# Python
+__pycache__/
+venv/
+.env
